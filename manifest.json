@@ -1,0 +1,10 @@
+{
+  "name": "PHOB RAK POS",
+  "short_name": "PHOB RAK",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f3ed",
+  "theme_color": "#263d30",
+  "lang": "th"
+}
