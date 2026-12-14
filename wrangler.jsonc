@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "phob-rak-pos",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "phob-rak-pos-db",
+      "database_id": "69d1f165-5cd3-4995-aff9-fdf580a9b982"
+    }
+  ]
+}
